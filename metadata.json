@@ -1,0 +1,6 @@
+{
+  "name": "Kúzelný ostrov",
+  "description": "Vzdelávacia dobrodružná hra pre deti na precvičovanie písmen slovenskej abecedy, číslic 1 až 6 a logického myslenia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
